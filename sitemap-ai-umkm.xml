@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- PILAR UTAMA AI & UMKM -->
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/sistem-klasifikasi-pelanggan-umkm-dasar.html</loc>
+    <lastmod>2026-01-28T09:06:19Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/implementasi-kmeans-knn-decision-tree-umkm.html</loc>
+    <lastmod>2026-01-28T09:56:34Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/sistem-klasifikasi-pelanggan-umkm-rfm-kmeans-knn-decision-tree.html</loc>
+    <lastmod>2026-01-28T09:58:43Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- AI & SISTEM CERDAS UNTUK UMKM -->
+  <url>
+    <loc>https://www.teknologinalar.my.id/2025/12/arsitektur-sistem-cerdas-untuk-umkm-2025.html</loc>
+    <lastmod>2025-12-19T04:13:29Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2025/11/cara-umkm-menggunakan-ai.html</loc>
+    <lastmod>2025-12-16T06:08:42Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2025/12/peran-ai-untuk-umkm-indonesia-2025.html</loc>
+    <lastmod>2025-12-17T07:35:20Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- SISTEM PENDUKUNG KEPUTUSAN (SPK) -->
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/spk-berbasis-ai-deep-learning.html</loc>
+    <lastmod>2026-01-26T08:54:24Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/metode-topsis-sistem-pendukung-keputusan.html</loc>
+    <lastmod>2026-01-26T08:59:22Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/metode-ahp-sistem-pendukung-keputusan.html</loc>
+    <lastmod>2026-01-26T08:59:37Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://www.teknologinalar.my.id/2026/01/metode-saw-sistem-pendukung-keputusan.html</loc>
+    <lastmod>2026-01-26T08:59:50Z</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+</urlset>
